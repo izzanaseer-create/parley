@@ -238,7 +238,7 @@
     <div class="entity money">
       <div class="entity-head">Payment / Charge</div>
       <div class="entity-body"><ul>
-        <li><code>type</code>: letter_fee ($20) · mediation_fee ($200 atomic) · extension_fee ($10+$10, ≤2) · free_resume (no charge) · reopen_fee ($5/$10) · regeneration_fee ($10) · signing_extension_fee ($5)</li>
+        <li><code>type</code>: letter_fee ($20) · mediation_fee ($ atomic) · extension_fee ($10+$10, ≤2) · free_resume (no charge) · reopen_fee ($5/$10) · regeneration_fee ($10) · signing_extension_fee ($5)</li>
         <li><code>status</code>: pending → succeeded | failed | refunded</li>
         <li><code>sequence_position</code> (first/second — PAY‑1 atomic dual charges)</li>
         <li>linked to the specific case event that triggered it — <b>never a bare balance</b></li>
@@ -306,7 +306,7 @@
     <div class="branches">
       <div class="branch"><span class="cond">Maya cancels (WD‑1)</span><span class="outcome">→ <span class="to">closed_withdrawn</span> (terminal)</span></div>
       <div class="branch"><span class="cond">14‑day no‑response (DASH‑1)</span><span class="outcome">→ <span class="to">closed_expired</span></span></div>
-      <div class="branch"><span class="cond"> $200 charges succeed (ON‑T5 / PAY‑1 / MUT‑5)</span><span class="outcome">→ <span class="to">briefing</span></span></div>
+      <div class="branch"><span class="cond"> $ charges succeed (ON‑T5 / PAY‑1 / MUT‑5)</span><span class="outcome">→ <span class="to">briefing</span></span></div>
     </div>
 
     <div class="step"><span class="num">3</span><div class="node state"><div class="title">briefing</div><div class="desc">Both parties submitting/locking briefings and formal documents.</div></div></div>
@@ -470,7 +470,7 @@
       <span class="beat-num">4</span>
       <div class="beat-block object"><span class="beat-icon"><svg viewBox="0 0 24 24"><use href="#ji-dollar"/></svg></span><span class="beat-label">Tom + Maya</span></div>
       <div class="beat-arrow"><span class="verb">both charged</span><svg viewBox="0 0 100 12" preserveAspectRatio="none"><line x1="0" y1="6" x2="94" y2="6" marker-end="url(#jarrowhead)"/></svg></div>
-      <div class="beat-block money"><span class="beat-icon"><svg viewBox="0 0 24 24"><use href="#ji-check"/></svg></span><span class="beat-label">$200</span><span class="beat-sub">atomic, ON‑T5/PAY‑1</span></div>
+      <div class="beat-block money"><span class="beat-icon"><svg viewBox="0 0 24 24"><use href="#ji-check"/></svg></span><span class="beat-label">$</span><span class="beat-sub">atomic, ON‑T5/PAY‑1</span></div>
     </div>
     <div class="beat">
       <span class="beat-num">5</span>
@@ -509,7 +509,7 @@
       <div class="beat-arrow"><span class="verb">creates + uploads/writes</span><svg viewBox="0 0 100 12" preserveAspectRatio="none"><line x1="0" y1="6" x2="94" y2="6" marker-end="url(#jarrowhead)"/></svg></div>
       <div class="beat-block object"><span class="beat-icon"><svg viewBox="0 0 24 24"><use href="#ji-doc"/></svg></span><span class="beat-label">Account + own letter/response</span><span class="beat-sub">MUT‑4</span></div>
       <div class="beat-arrow"><span class="verb">both charged</span><svg viewBox="0 0 100 12" preserveAspectRatio="none"><line x1="0" y1="6" x2="94" y2="6" marker-end="url(#jarrowhead)"/></svg></div>
-      <div class="beat-block money"><span class="beat-icon"><svg viewBox="0 0 24 24"><use href="#ji-dollar"/></svg></span><span class="beat-label">$200</span><span class="beat-sub">MUT‑5</span></div>
+      <div class="beat-block money"><span class="beat-icon"><svg viewBox="0 0 24 24"><use href="#ji-dollar"/></svg></span><span class="beat-label">$</span><span class="beat-sub">MUT‑5</span></div>
     </div>
     <div class="beat">
       <span class="beat-num">4</span>
